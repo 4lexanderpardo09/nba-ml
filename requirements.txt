@@ -1,0 +1,1 @@
+requests\npandas\npyarrow\nsqlalchemy\nlightgbm\nscikit-learn
